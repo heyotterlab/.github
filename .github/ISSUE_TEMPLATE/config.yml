@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Chat with the community on Discord
+    url: https://discord.gg/nRgB8ARJ66
+    about: Quick questions, hellos and "is this normal?" are best on Discord. Beginners welcome.
+  - name: Share a project
+    url: https://github.com/heyotterlab/community-projects/issues/new?template=share-a-project.yml
+    about: Built something? Show it in community-projects. Unfinished and messy is welcome.
